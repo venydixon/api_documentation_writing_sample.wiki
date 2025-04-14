@@ -31,4 +31,5 @@ You can use the balance request to find out what's the amount available on a cre
 
 GET operation is possible only for this request!
 End-point for this operation:
+
 {{baseUrl}}/v1/balance
