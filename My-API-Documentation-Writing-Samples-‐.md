@@ -61,3 +61,7 @@ Response Code 200: OK
         }
     ]
 }
+
+
+#### Parameters: 
+`<Parameter1> `- this is when you should use it; type; optional/mandatory; do we have pre-fixed values; enter an example...
