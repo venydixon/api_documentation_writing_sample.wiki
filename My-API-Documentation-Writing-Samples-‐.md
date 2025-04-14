@@ -17,7 +17,7 @@ give an example how it may look like:
   -u sk_test_51QjihhRpXOGkLIDCSKRPUj3D3RFiuzndR3WojaKDMw69sJDUELK6Xlibm4mnCWACfPltLO11QhR04u5BkDCnZRLO00HIwcPPZM:
 
 ## Requests and Responses of the Stripe API
-what are the request you can use...
+what are the requests you can use...
 What can you expect as a response...
 200 OK
 400 Bad Request
@@ -39,6 +39,7 @@ End-point for this operation:
 Responses will return standard codes
 
 Response Code 200: OK 
+
 
 
 
