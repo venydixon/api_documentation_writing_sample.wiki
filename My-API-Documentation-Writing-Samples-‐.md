@@ -29,7 +29,7 @@ As a developer using the Sripe API you can:
 ### 
 You can use the balance request to find out what's the amount available on a credit card
 
-GET operation is possible only for this request!
+`GET` operation is possible only for this request!
 End-point for this operation:
 
-{{baseUrl}}/v1/balance
+**`{{baseUrl}}/v1/balance`**
