@@ -19,11 +19,13 @@ give an example how it may look like:
 ## Requests and Responses of the Stripe API
 what are the request you can use...
 What can you expect as a response...
+200 OK
+400 Bad Request
 
 ## Functionality
 What can one do using the Stripe API?
 
-As a developer using the Sripe API you can: 
+As a developer using the Stripe API you can: 
 - Check balance on a credit card
 - ...
 ### 
@@ -37,6 +39,7 @@ End-point for this operation:
 Responses will return standard codes
 
 Response Code 200: OK 
+
 
 
 {
