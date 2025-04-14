@@ -19,7 +19,9 @@ give an example how it may look like:
 ## Requests and Responses of the Stripe API
 what are the requests you can use...
 What can you expect as a response...
+
 200 OK
+
 400 Bad Request
 
 ## Functionality
